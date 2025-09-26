@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>极简笔记</title>
+    <meta name="theme-color" content="#f0f2f5"/>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+    <div id="notes-list-view" class="view active">
+        <header class="header">
+            <h1>极简笔记</h1>
+        </header>
+        <main class="main-content">
+            <div id="notes-container">
+                <p class="empty-state">还没有笔记，点击右下角按钮添加一个吧！</p>
+            </div>
+        </main>
+        <button id="add-note-btn" class="fab">+</button>
+    </div>
+
+    <div id="note-editor-view" class="view">
+        <header class="header">
+            <button id="back-btn" class="icon-btn">←</button>
+            <input type="text" id="note-title" placeholder="标题">
+            <button id="delete-note-btn" class="icon-btn">🗑️</button>
+        </header>
+        <main class="main-content">
+            <textarea id="note-content" placeholder="在这里写下你的想法..."></textarea>
+        </main>
+        <button id="save-note-btn" class="fab">✓</button>
+    </div>
+
+    <script src="database.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
